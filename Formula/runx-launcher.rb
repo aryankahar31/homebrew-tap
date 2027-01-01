@@ -5,21 +5,21 @@ class RunxLauncher < Formula
 
   on_macos do
     if Hardware::CPU.arm?
-      url "https://github.com/aryankahar31/runx/releases/download/v0.7.3/runx-macos-arm64.tar.gz"
-      sha256 "09685eff96848bfd0dbe1590aec0c9055128ab87877a8f93fb1f74df1260986b"
+      url "https://github.com/aryankahar31/runx/releases/download/v0.7.4/runx-macos-arm64.tar.gz"
+      sha256 "8357308afab1f850ae93ddb37566fe7c18004ec4d9664850b1d482316769500c"
     else
-      url "https://github.com/aryankahar31/runx/releases/download/v0.7.3/runx-macos-x64.tar.gz"
-      sha256 "1fc1c25af1c0658214cb75e1caab2018db90a033333a14d14a2a721b089013b7"
+      url "https://github.com/aryankahar31/runx/releases/download/v0.7.4/runx-macos-x64.tar.gz"
+      sha256 "6e8cffa3441afda793e4ff1820f1407e31e4a131669b8dda5b1d5e9936ee07c8"
     end
   end
 
   on_linux do
     if Hardware::CPU.arm?
-      url "https://github.com/aryankahar31/runx/releases/download/v0.7.3/runx-linux-arm64.tar.gz"
-      sha256 "cb2b5dfb86a79e276a82a6d2c4d71aa04f3a6e79da3d069d6c4c1999b00b8e7e"
+      url "https://github.com/aryankahar31/runx/releases/download/v0.7.4/runx-linux-arm64.tar.gz"
+      sha256 "3ec57f71922456074512b82b4cb527e5040e631ce259f768e9cd617515a0ccda"
     else
-      url "https://github.com/aryankahar31/runx/releases/download/v0.7.3/runx-linux-x64.tar.gz"
-      sha256 "7fc383ad3cd84684f1542bb76fb634cf05dc0b38c0fa97a268f347965169e2cf"
+      url "https://github.com/aryankahar31/runx/releases/download/v0.7.4/runx-linux-x64.tar.gz"
+      sha256 "2d616d1bb25856730fe6cd940a175712da686cf73c843ce2ae3a147977103765"
     end
   end
 
